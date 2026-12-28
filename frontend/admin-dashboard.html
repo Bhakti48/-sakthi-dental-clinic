@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Sakthi Dental Clinic</title>
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="admin-dashboard.html" class="brand">🦷 Sakthi Dental Clinic <small>Staff</small></a>
+        <ul class="nav-links">
+            <li><a href="admin-dashboard.html">Dashboard</a></li>
+            <li><a href="billing.html">Billing</a></li>
+            <li><a href="index.html">View Website</a></li>
+            <li><button id="logoutBtn" class="nav-button">Logout</button></li>
+        </ul>
+    </nav>
+
+    <main class="page wide">
+        <h1>Admin Dashboard</h1>
+        <p id="welcome"></p>
+
+        <h2>All Appointments</h2>
+
+        <div class="table-wrap">
+            <table id="appointmentsTable">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Patient</th>
+                        <th>Doctor</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                        <th>Reason</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="appointmentsBody">
+                </tbody>
+            </table>
+        </div>
+
+        <p id="message"></p>
+    </main>
+
+    <script src="js/staff-nav.js"></script>
+    <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

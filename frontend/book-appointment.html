@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Sakthi Dental Clinic</title>
+    <link rel="stylesheet" href="css/nav.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="index.html" class="brand">🦷 Sakthi Dental Clinic</a>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#treatments">Treatments</a></li>
+            <li><a href="doctors.html">Doctors</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="login.html">Staff Login</a></li>
+            <li><a href="book-appointment.html" class="cta">Book Appointment</a></li>
+        </ul>
+    </nav>
+
+    <main class="page">
+        <h1>Book an Appointment</h1>
+
+        <form id="bookingForm">
+            <label>Patient:</label>
+            <input type="text" id="patient" list="patientList" placeholder="Type a name or phone number" autocomplete="off" required>
+            <datalist id="patientList"></datalist>
+
+            <label>Doctor:</label>
+            <select id="doctor" required>
+                <option value="">-- Select doctor --</option>
+            </select>
+
+            <label>Date:</label>
+            <input type="date" id="appointmentDate" required>
+
+            <label>Time:</label>
+            <input type="time" id="appointmentTime" required>
+
+            <label>Reason for visit:</label>
+            <input type="text" id="reason">
+
+            <button type="submit">Book Appointment</button>
+        </form>
+
+        <p id="message"></p>
+    </main>
+
+    <script src="js/book-appointment.js"></script>
+</body>
+</html>
